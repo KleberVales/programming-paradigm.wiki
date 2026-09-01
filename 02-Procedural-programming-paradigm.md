@@ -2,6 +2,14 @@
 <p>Procedural programming is a programming paradigm where you write code as a sequence of step-by-step instructions, organized into <strong>procedures</strong> (also called functions or subroutines) that the computer executes in order.</p>
 <h2>Core Idea</h2>
 <p>Think of it like a recipe: do this, then this, then this. The program is a list of instructions, and procedures let you group related instructions together so you can reuse them instead of repeating code.</p>
+
+### Characteristics of Procedural Programming:
+
+- Code organized into functions/procedures (reusable blocks)
+- Data and functions are separated (unlike OOP, where they are together in the class)
+- Linear/sequential execution with branching (loops, conditionals)
+- Emphasis on "what to do" (algorithms) instead of "who does it" (objects)
+
 <h2>Key Characteristics</h2>
 <p><strong>1. Procedures/Functions</strong>
 Blocks of code that perform a specific task and can be called from anywhere in the program.</p>
